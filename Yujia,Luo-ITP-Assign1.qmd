@@ -1,0 +1,86 @@
+---
+title: "ITP-W03-Shopify Store - Assignment 1 - Shopify Orientation and Admin Exploration"
+author: "Yujia Luo"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    embed-resources: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Shopify Learning Materials
+
+Shopify Academy: <https://www.shopifyacademy.com/>
+
+I completed the assigned Shopify learning materials:
+
+- Introduction to Shopify (20 min)
+- Navigating the Shopify Admin (20 min)
+- Developing on Shopify (60 min)
+
+## Evidence of Completion
+
+### Introduction to Shopify
+
+![](image/Shopify%201.png){width=80%}
+
+### Navigating the Shopify Admin
+
+![](image/Shopify%202.png){width=80%}
+
+### Developing on Shopify
+
+![](image/Shopify%203.png){width=80%}
+
+# Shopify Admin Guided Tour
+
+Shopify Admin Guided Tour:
+
+<https://www.shopifyacademy.com/shopify-admin-guided-tour>
+
+I also completed the Shopify Admin Guided Tour and explored the Shopify admin area.
+
+## Shopify Admin Screenshot
+
+![](image/Shopify%204.png){width=80%}
+
+# Feature Reflection
+
+## Products
+
+The Products feature allows retailers to add, organize, and manage items for sale. Businesses can upload product descriptions, prices, images, and inventory information. This feature is important because customers need accurate product information to make purchasing decisions.
+
+## Collections
+
+Collections help retailers group similar products into categories. For example, a Farm Store could create collections such as Fresh Produce, Gift Baskets, and Local Honey. This improves product discovery and shopping convenience.
+
+## Orders
+
+The Orders feature allows businesses to track purchases, process payments, and manage fulfillment. It helps retailers efficiently handle customer transactions and maintain accurate records.
+
+## Customers
+
+The Customers feature stores customer information and purchase history. Businesses can use this data to provide better service and build long-term customer relationships.
+
+## Analytics
+
+Analytics provides data on sales, customer behavior, and website traffic. Retailers can use these insights to evaluate performance and make better business decisions.
+
+# CPP Farm Store Application Reflection
+
+Shopify could provide significant benefits to the Cal Poly Pomona Farm Store by expanding its ability to sell products online and reach customers beyond the campus community. The platform could help manage locally grown produce, gift baskets, specialty food products, and seasonal promotions through a centralized system. Features such as online ordering, inventory tracking, customer management, marketing tools, and analytics would allow the Farm Store to improve operational efficiency and better understand customer preferences. In addition, Shopify could support gift basket customization, online shipping, and promotional campaigns, helping the Farm Store strengthen its connection with customers while increasing sales and brand awareness.
+
+# Appendix
+
+## GitHub Page
+
+Add GitHub Page URL here.
+
+## GitHub Repository
+
+Add GitHub Repository URL here.
